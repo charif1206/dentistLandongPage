@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "Dr. Abed Meraim Dental Clinic | د. عبد مريم"
+  },
+  "branding": {
+    "logoAlt": "A-Dentech logo"
+  },
+  "navigation": {
+    "items": [
+      {
+        "text": "الرئيسية",
+        "href": "#"
+      },
+      {
+        "text": "خدماتنا",
+        "href": "#services"
+      },
+      {
+        "text": "من نحن",
+        "href": "#about"
+      },
+      {
+        "text": "اتصل بنا",
+        "href": "#contact"
+      }
+    ],
+    "bookText": "احجز الآن"
+  },
+  "links": {
+    "bookingWhatsapp": "https://wa.me/213540054548?text=مرحبا، أريد حجز موعد.",
+    "facebook": "https://www.facebook.com/Dr.Amine.AbedMeraim?utm_source=ig&utm_medium=social&utm_content=link_in_bio#",
+    "instagram": "https://www.instagram.com/dr_abed_meraim_adentech/"
+  },
+  "hero": {
+    "title": "ابتسامة مريحة بدون ألم وبأحدث التقنيات الرقمية",
+    "description": "احجز موعدك الآن واسترجع ثقتك خلال وقت قصير في عيادة مجهزة بأحدث المعايير الطبية لضمان راحتك وسلامتك.",
+    "ctaText": "احجز عبر واتساب الآن"
+  },
+  "trust": {
+    "quote": "\"حتى أثناء العلاج… بعض مرضانا يشعرون بالراحة لدرجة النوم\"",
+    "subtitle": "نحن لا نعالج الأسنان فقط، بل نهتم براحة المريض أولاً."
+  },
+  "services": {
+    "title": "خدماتنا المتخصصة",
+    "ctaText": "استكشف كافة الخدمات واحجز الآن",
+    "items": [
+      {
+        "icon": "healing",
+        "title": "قلع بدون ألم",
+        "description": "نستخدم تقنيات حديثة تضمن لك تجربة مريحة وسريعة دون الشعور بأي ألم."
+      },
+      {
+        "icon": "model_training",
+        "title": "زراعة الأسنان ثلاثية الأبعاد",
+        "description": "دقة متناهية في زراعة الأسنان باستخدام التخطيط الرقمي لضمان أفضل النتائج."
+      },
+      {
+        "icon": "auto_fix_high",
+        "title": "تبييض الأسنان",
+        "description": "ابتسامة ناصعة البياض باستخدام أحدث أجهزة الليزر والمواد الآمنة تماماً."
+      },
+      {
+        "icon": "biotech",
+        "title": "حشوات تجميلية",
+        "description": "ترميم الأسنان بحشوات غير مرئية تماثل لون وشكل السن الطبيعي بدقة."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "لماذا تختار عيادة د. عبد مريم؟",
+    "items": [
+      {
+        "icon": "devices",
+        "title": "تقنيات رقمية حديثة",
+        "description": "أحدث الأجهزة العالمية لضمان الدقة والسرعة."
+      },
+      {
+        "icon": "verified_user",
+        "title": "راحة وأمان",
+        "description": "نظام تعقيم صارم وبيئة هادئة لكل مريض."
+      },
+      {
+        "icon": "celebration",
+        "title": "نتائج طبيعية",
+        "description": "نركز على الجمالية الطبيعية التي تناسب ملامحك."
+      },
+      {
+        "icon": "apartment",
+        "title": "عيادة عصرية",
+        "description": "موقع استراتيجي وتجهيزات مريحة وحديثة."
+      }
+    ],
+    "experience": {
+      "value": "4+ سنوات",
+      "label": "من الخبرة والتميز"
+    }
+  },
+  "journey": {
+    "title": "رحلة علاجك معنا",
+    "subtitle": "خطوات بسيطة وواضحة لابتسامة مثالية",
+    "steps": [
+      {
+        "alt": "الخطوة 1",
+        "src": "images/steps/step1.webp"
+      },
+      {
+        "alt": "الخطوة 2",
+        "src": "images/steps/step2.webp"
+      },
+      {
+        "alt": "الخطوة 3",
+        "src": "images/steps/step3.webp"
+      },
+      {
+        "alt": "الخطوة 4",
+        "src": "images/steps/step4.webp"
+      },
+      {
+        "alt": "الخطوة 5",
+        "src": "images/steps/step5.webp"
+      },
+      {
+        "alt": "الخطوة 6",
+        "src": "images/steps/step6.webp"
+      }
+    ]
+  },
+  "results": {
+    "title": "نتائجنا تتحدث عنا",
+    "beforeLabel": "قبل",
+    "afterLabel": "بعد",
+    "beforeImage": {
+      "src": "images/beforAfter/befor.webp",
+      "alt": "قبل العلاج"
+    },
+    "afterImage": {
+      "src": "images/beforAfter/after.webp",
+      "alt": "بعد العلاج"
+    }
+  },
+  "clinicGallery": {
+    "title": "جولة داخل العيادة",
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDNk6ABWlJqO9SulDhlY2h-XOrah-TpZObjQPcxQh-rOO4bnEf1AboEsNS-y5XqAMi64GXj5OchN8aBG00bs79bUD2Z2MohNCKpcGK5tSpQiDmr7dHf8rukCjWXsVtfCOE17YtOtsua-toLMsqWvlWNpOritMKQ-q_MbSBqHMWrRUuksI-_9DvlS6tYhNRq8hCjGYXV5AAqa8bXwvxhZsj8WD603F7jBhaElMrNmTeTJNf8VTUxa52dx_Lo4da-rGh7Lc6Hva9XZKk",
+        "alt": "صورة داخل العيادة 1"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDRqVF1gJFgwAEqBezuDEf6BaW8gkv7f-fL2fBYb5SidQETXo9uB57indJ8nI6E25yOkFm7nKXDfCyoZYMTYjFi1JiymEbAw57T7MxVJIviVD_IwOCz6mgfl7yOQY4MjFd3XWQCOFOMyXfwLj7tZAcEgU8aZVDSgIz0IUky50-YEf4TLDQgxbEl9H0JsBe1zUwehDwKO8DyN5p-kjf20UYLAxLS6wNdWOOaPaAtPlcfkhXcxDjxPahXnxS5oVxZ3Ni5MWpf07q8iKE",
+        "alt": "صورة داخل العيادة 2"
+      }
+    ]
+  },
+  "doctor": {
+    "name": "د. عبد مريم",
+    "description": "متخصص في طب وجراحة الأسنان، يجمع بين الخبرة العيادية الطويلة والشغف بأحدث ما توصل إليه العلم في مجال التجميل والزراعة الرقمية.",
+    "offer": {
+      "title": "عرض خاص للمرضى الجدد",
+      "description": "احصل على فحص شامل مجاني عند حجزك لموعد تنظيف الأسنان الأول.",
+      "note": "خصم خاص للمرضى الجدد لفترة محدودة!"
+    }
+  },
+  "contact": {
+    "title": "موقعنا ومعلومات التواصل",
+    "addressLabel": "العنوان:",
+    "address": "حي بنسونة – المدينة الجديدة، فوق صيدلية مجاهد، مقابل مقهى الرتاج و Mega Pizza",
+    "phoneLabel": "الهاتف:",
+    "phone": "0540 05 45 48",
+    "hoursLabel": "ساعات العمل:",
+    "hours": "السبت - الخميس: 09:00 صباحاً - 05:00 مساءً",
+    "followLabel": "تابعنا على",
+    "mapLink": "https://wa.me/213540054548?text=مرحبا، أريد حجز موعد.",
+    "mapText": "افتح الموقع في الخرائط"
+  },
+  "finalCta": {
+    "title": "لا تؤجل ابتسامتك – احجز الآن واستمتع بصحة أسنان مثالية",
+    "description": "فريقنا جاهز لاستقبالك وتوفير أفضل رعاية طبية ممكنة.",
+    "buttonText": "احجز موعدك الآن"
+  },
+  "footer": {
+    "brand": "د. عبد مريم",
+    "links": [
+      {
+        "text": "سياسة الخصوصية",
+        "href": "#"
+      },
+      {
+        "text": "الشروط والأحكام",
+        "href": "#"
+      },
+      {
+        "text": "واتساب",
+        "href": "https://wa.me/213540054548"
+      }
+    ]
+  }
+}

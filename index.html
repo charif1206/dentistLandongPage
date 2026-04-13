@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dr. Abed Meraim Dental Clinic | د. عبد مريم</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Almarai:wght@300;400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#191c1e",
+                    "tertiary-fixed": "#69ff87",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002108",
+                    "inverse-surface": "#2d3133",
+                    "on-tertiary-fixed-variant": "#00531e",
+                    "inverse-primary": "#a9c7ff",
+                    "primary-container": "#005eb8",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "secondary": "#4f6169",
+                    "primary-fixed": "#d6e3ff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#00478d",
+                    "secondary-fixed": "#d2e6ef",
+                    "on-primary-fixed-variant": "#00468c",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed-dim": "#b6cad2",
+                    "on-primary-container": "#c8daff",
+                    "tertiary-container": "#006f2b",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-tertiary-container": "#56f77b",
+                    "surface-variant": "#e0e3e5",
+                    "on-secondary-fixed": "#0b1e24",
+                    "on-secondary-fixed-variant": "#374951",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#00541e",
+                    "tertiary-fixed-dim": "#3ce36a",
+                    "surface-tint": "#005db6",
+                    "surface-container-high": "#e6e8ea",
+                    "on-background": "#191c1e",
+                    "background": "#f7f9fb",
+                    "surface-container-highest": "#e0e3e5",
+                    "error": "#ba1a1a",
+                    "surface-container": "#eceef0",
+                    "surface-dim": "#d8dadc",
+                    "surface-container-low": "#f2f4f6",
+                    "on-secondary-container": "#55676f",
+                    "secondary-container": "#d2e6ef",
+                    "outline": "#727783",
+                    "surface": "#f7f9fb",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c2c6d4",
+                    "on-surface-variant": "#424752",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "Almarai", "sans-serif"],
+                    "body": ["Plus Jakarta Sans", "Almarai", "sans-serif"],
+                    "label": ["Plus Jakarta Sans", "Almarai", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Almarai', 'Plus Jakarta Sans', sans-serif; }
+        .tonal-shift-no-border { background-color: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f2f4f6; }
+        ::-webkit-scrollbar-thumb { background: #00478d; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_10px_40px_rgba(0,71,141,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center">
+<img alt="A-Dentech logo" class="h-24 md:h-28 w-auto object-contain" id="nav-logo" src="images/logo/Gemini_Generated_Image_5he1wv5he1wv5he1-removebg-preview.webp"/>
+</div>
+<div class="hidden md:flex items-center gap-8 font-manrope font-bold text-lg" id="main-nav-links">
+<a class="text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1" href="#" id="nav-link-home">الرئيسية</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#services" id="nav-link-services">خدماتنا</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#about" id="nav-link-about">من نحن</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#contact" id="nav-link-contact">اتصل بنا</a>
+</div>
+<a class="bg-tertiary text-on-tertiary px-8 py-2.5 rounded-xl font-bold hover:opacity-90 transition-all flex items-center gap-2" data-booking-link="true" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="nav-book-link">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span id="nav-book-text">احجز الآن</span>
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="pt-32 pb-20 px-8 max-w-7xl mx-auto overflow-hidden" id="hero">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 text-right">
+<h1 class="text-5xl lg:text-7xl font-headline font-extrabold text-primary leading-snug mb-6" id="hero-title">
+                    ابتسامة مريحة بدون ألم وبأحدث التقنيات الرقمية
+                </h1>
+<p class="text-xl text-secondary mb-10 leading-relaxed max-w-2xl" id="hero-description">
+                    احجز موعدك الآن واسترجع ثقتك خلال وقت قصير في عيادة مجهزة بأحدث المعايير الطبية لضمان راحتك وسلامتك.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-start">
+<a class="bg-tertiary text-on-tertiary px-10 py-5 rounded-xl text-xl font-bold shadow-lg hover:translate-y-[-2px] transition-all flex items-center justify-center gap-3" data-booking-link="true" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="hero-book-link">
+<span class="material-symbols-outlined text-3xl">chat</span>
+<span id="hero-book-text">احجز عبر واتساب الآن</span>
+                    </a>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary-container/10 rounded-full blur-3xl"></div>
+<img class="rounded-[2.5rem] shadow-2xl w-full object-cover aspect-[4/5] border-8 border-white" data-alt="happy patient smiling confidently in a modern dental clinic setting with soft professional lighting and clean background" src="/images/medecin.webp"/>
+</div>
+</div>
+</section>
+<!-- Trust Statement -->
+<section class="bg-surface-container-low py-20 px-8" id="trust">
+<div class="max-w-4xl mx-auto text-center">
+<div class="flex justify-center mb-6">
+<span class="material-symbols-outlined text-5xl text-tertiary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-headline font-bold text-on-surface leading-snug italic" id="trust-quote">
+                "حتى أثناء العلاج… بعض مرضانا يشعرون بالراحة لدرجة النوم"
+            </h2>
+<p class="mt-4 text-primary font-bold" id="trust-subtitle">نحن لا نعالج الأسنان فقط، بل نهتم براحة المريض أولاً.</p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-24 px-8 max-w-7xl mx-auto" id="services">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-headline font-black text-primary mb-4" id="services-title">خدماتنا المتخصصة</h2>
+<div class="h-1.5 w-24 bg-tertiary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="services-grid">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow flex flex-col items-center text-center" data-service-card="true">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-service-icon="true">healing</span>
+</div>
+<h3 class="text-xl font-bold mb-4" data-service-title="true">قلع بدون ألم</h3>
+<p class="text-secondary leading-relaxed" data-service-description="true">نستخدم تقنيات حديثة تضمن لك تجربة مريحة وسريعة دون الشعور بأي ألم.</p>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow flex flex-col items-center text-center" data-service-card="true">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-service-icon="true">model_training</span>
+</div>
+<h3 class="text-xl font-bold mb-4" data-service-title="true">زراعة الأسنان ثلاثية الأبعاد</h3>
+<p class="text-secondary leading-relaxed" data-service-description="true">دقة متناهية في زراعة الأسنان باستخدام التخطيط الرقمي لضمان أفضل النتائج.</p>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow flex flex-col items-center text-center" data-service-card="true">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-service-icon="true">auto_fix_high</span>
+</div>
+<h3 class="text-xl font-bold mb-4" data-service-title="true">تبييض الأسنان</h3>
+<p class="text-secondary leading-relaxed" data-service-description="true">ابتسامة ناصعة البياض باستخدام أحدث أجهزة الليزر والمواد الآمنة تماماً.</p>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow flex flex-col items-center text-center" data-service-card="true">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary" data-service-icon="true">biotech</span>
+</div>
+<h3 class="text-xl font-bold mb-4" data-service-title="true">حشوات تجميلية</h3>
+<p class="text-secondary leading-relaxed" data-service-description="true">ترميم الأسنان بحشوات غير مرئية تماثل لون وشكل السن الطبيعي بدقة.</p>
+</div>
+</div>
+<div class="mt-16 text-center">
+<a class="inline-flex items-center gap-3 text-primary font-extrabold text-xl hover:gap-5 transition-all" data-booking-link="true" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="services-cta-link">
+<span id="services-cta-text">استكشف كافة الخدمات واحجز الآن</span>
+                <span class="material-symbols-outlined">arrow_back</span>
+</a>
+</div>
+</section>
+<!-- Why Us -->
+<section class="bg-primary text-white py-24 px-8" id="why-us">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-headline font-bold mb-8" id="why-us-title">لماذا تختار عيادة د. عبد مريم؟</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8" id="why-us-grid">
+<div class="flex items-start gap-4" data-why-item="true">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl" data-why-icon="true">devices</span>
+<div>
+<h4 class="font-bold text-lg mb-2" data-why-title="true">تقنيات رقمية حديثة</h4>
+<p class="text-white/70 text-sm" data-why-description="true">أحدث الأجهزة العالمية لضمان الدقة والسرعة.</p>
+</div>
+</div>
+<div class="flex items-start gap-4" data-why-item="true">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl" data-why-icon="true">verified_user</span>
+<div>
+<h4 class="font-bold text-lg mb-2" data-why-title="true">راحة وأمان</h4>
+<p class="text-white/70 text-sm" data-why-description="true">نظام تعقيم صارم وبيئة هادئة لكل مريض.</p>
+</div>
+</div>
+<div class="flex items-start gap-4" data-why-item="true">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl" data-why-icon="true">celebration</span>
+<div>
+<h4 class="font-bold text-lg mb-2" data-why-title="true">نتائج طبيعية</h4>
+<p class="text-white/70 text-sm" data-why-description="true">نركز على الجمالية الطبيعية التي تناسب ملامحك.</p>
+</div>
+</div>
+<div class="flex items-start gap-4" data-why-item="true">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl" data-why-icon="true">apartment</span>
+<div>
+<h4 class="font-bold text-lg mb-2" data-why-title="true">عيادة عصرية</h4>
+<p class="text-white/70 text-sm" data-why-description="true">موقع استراتيجي وتجهيزات مريحة وحديثة.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<img class="rounded-3xl shadow-2xl" data-alt="ultra-modern dental surgery room with futuristic equipment blue ambient lighting and ergonomic chairs" src="/images/3dModel.webp"/>
+<div class="absolute -bottom-6 -right-6 bg-tertiary p-6 rounded-2xl shadow-xl">
+<p class="text-2xl font-black" id="experience-value">4+ سنوات</p>
+<p class="text-sm" id="experience-label">من الخبرة والتميز</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Phase 1 Gallery: Procedure Steps -->
+<section class="py-24 px-8 overflow-hidden" id="journey">
+<div class="max-w-7xl mx-auto mb-12">
+<h2 class="text-4xl font-headline font-black text-primary" id="journey-title">رحلة علاجك معنا</h2>
+<p class="text-secondary mt-2" id="journey-subtitle">خطوات بسيطة وواضحة لابتسامة مثالية</p>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-12 snap-x px-4 no-scrollbar" id="journey-steps">
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 1" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step1.webp"/>
+</div>
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 2" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step2.webp"/>
+</div>
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 3" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step3.webp"/>
+</div>
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 4" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step4.webp"/>
+</div>
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 5" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step5.webp"/>
+</div>
+<div class="min-w-[300px] snap-center bg-surface-container-low p-4 rounded-3xl border border-outline/20 shadow-sm">
+<img alt="الخطوة 6" class="w-full aspect-[4/3] object-cover rounded-2xl" data-step-image="true" src="images/steps/step6.webp"/>
+</div>
+</div>
+</section>
+<!-- Phase 2 Before/After -->
+<section class="bg-surface-container py-24 px-8" id="results">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-4xl font-headline font-black text-primary text-center mb-16" id="results-title">نتائجنا تتحدث عنا</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="bg-white p-4 rounded-[2rem] shadow-lg">
+<div class="flex gap-2 mb-4 justify-between px-4">
+<span class="bg-error/10 text-error px-4 py-1 rounded-full text-sm font-bold" id="results-before-label">قبل</span>
+
+</div>
+<img class="rounded-2xl w-full aspect-video object-cover" data-alt="split screen dental comparison before and after restorative treatment showing yellowed uneven teeth versus bright white aligned smile" id="results-before-image" src="images/beforAfter/befor.webp"/>
+</div>
+<div class="bg-white p-4 rounded-[2rem] shadow-lg">
+<div class="flex gap-2 mb-4 justify-between px-4">
+
+<span class="bg-tertiary/10 text-tertiary px-4 py-1 rounded-full text-sm font-bold" id="results-after-label">بعد</span>
+</div>
+<img class="rounded-2xl w-full aspect-video object-cover" data-alt="close up dental work transformation before and after orthodontic alignment and professional whitening" id="results-after-image" src="images/beforAfter/after.webp"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Video Sections -->
+
+<!-- Clinic Images -->
+<section class="bg-surface-container-low py-24 px-8" id="clinic-gallery">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-4xl font-headline font-black text-primary text-center mb-16" id="clinic-title">جولة داخل العيادة</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="clinic-images">
+<img class="rounded-3xl shadow-xl aspect-video object-cover" data-alt="luxurious dental clinic reception area with white marble floors comfortable chairs and minimalist design" data-clinic-image="true" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNk6ABWlJqO9SulDhlY2h-XOrah-TpZObjQPcxQh-rOO4bnEf1AboEsNS-y5XqAMi64GXj5OchN8aBG00bs79bUD2Z2MohNCKpcGK5tSpQiDmr7dHf8rukCjWXsVtfCOE17YtOtsua-toLMsqWvlWNpOritMKQ-q_MbSBqHMWrRUuksI-_9DvlS6tYhNRq8hCjGYXV5AAqa8bXwvxhZsj8WD603F7jBhaElMrNmTeTJNf8VTUxa52dx_Lo4da-rGh7Lc6Hva9XZKk"/>
+<img class="rounded-3xl shadow-xl aspect-video object-cover" data-alt="modern dental examination room with panoramic windows and clean sterile clinical environment" data-clinic-image="true" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRqVF1gJFgwAEqBezuDEf6BaW8gkv7f-fL2fBYb5SidQETXo9uB57indJ8nI6E25yOkFm7nKXDfCyoZYMTYjFi1JiymEbAw57T7MxVJIviVD_IwOCz6mgfl7yOQY4MjFd3XWQCOFOMyXfwLj7tZAcEgU8aZVDSgIz0IUky50-YEf4TLDQgxbEl9H0JsBe1zUwehDwKO8DyN5p-kjf20UYLAxLS6wNdWOOaPaAtPlcfkhXcxDjxPahXnxS5oVxZ3Ni5MWpf07q8iKE"/>
+</div>
+</div>
+</section>
+<!-- Doctor Profile & Special Offer -->
+<section class="py-24 px-8 max-w-7xl mx-auto" id="about">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="flex-1">
+<div class="relative">
+<div class="absolute inset-0 bg-primary translate-x-4 translate-y-4 rounded-[3rem] -z-10"></div>
+<img class="rounded-[3rem] w-full aspect-[4/5] object-cover" data-alt="professional portrait of Dr. Abed Meraim wearing medical scrubs smiling confidently in a modern dental office" src="images/medecin.webp"/>
+</div>
+</div>
+<div class="flex-1">
+<h2 class="text-4xl font-headline font-black text-primary mb-6" id="doctor-name">د. عبد مريم</h2>
+<p class="text-xl text-secondary mb-8 leading-relaxed" id="doctor-description">
+                    متخصص في طب وجراحة الأسنان، يجمع بين الخبرة العيادية الطويلة والشغف بأحدث ما توصل إليه العلم في مجال التجميل والزراعة الرقمية.
+                </p>
+<div class="bg-tertiary/10 p-8 rounded-3xl border-r-8 border-tertiary">
+<h3 class="text-2xl font-bold text-tertiary mb-3" id="doctor-offer-title">عرض خاص للمرضى الجدد</h3>
+<p class="text-lg text-on-surface mb-4" id="doctor-offer-description">احصل على فحص شامل مجاني عند حجزك لموعد تنظيف الأسنان الأول.</p>
+<p class="font-bold text-primary italic" id="doctor-offer-note">خصم خاص للمرضى الجدد لفترة محدودة!</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Contact -->
+<section class="bg-surface-container-highest py-24 px-8" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="order-2 lg:order-1">
+<h2 class="text-3xl font-headline font-bold text-primary mb-8" id="contact-title">موقعنا ومعلومات التواصل</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+<div>
+<p class="font-bold text-xl mb-1" id="contact-address-label">العنوان:</p>
+<p class="text-secondary" id="contact-address">حي بنسونة – المدينة الجديدة، فوق صيدلية مجاهد، مقابل مقهى الرتاج و Mega Pizza</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">phone_iphone</span>
+<div>
+<p class="font-bold text-xl mb-1" id="contact-phone-label">الهاتف:</p>
+<p class="text-secondary" dir="ltr" id="contact-phone">0540 05 45 48</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">schedule</span>
+<div>
+<p class="font-bold text-xl mb-1" id="contact-hours-label">ساعات العمل:</p>
+<p class="text-secondary" id="contact-hours">السبت - الخميس: 09:00 صباحاً - 05:00 مساءً</p>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<p class="font-bold text-xl mb-4 text-primary" id="contact-follow-label">تابعنا على</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex items-center justify-center gap-3 px-5 py-3 rounded-xl font-bold text-white bg-[#1877F2] hover:opacity-90 transition-all" href="https://www.facebook.com/Dr.Amine.AbedMeraim?utm_source=ig&utm_medium=social&utm_content=link_in_bio#" id="facebook-link" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">facebook</span>
+              Facebook
+            </a>
+<a class="inline-flex items-center justify-center gap-3 px-5 py-3 rounded-xl font-bold text-white bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] hover:opacity-90 transition-all" href="https://www.instagram.com/dr_abed_meraim_adentech/" id="instagram-link" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">camera_alt</span>
+              Instagram
+            </a>
+</div>
+</div>
+<div class="mt-12">
+<a class="bg-tertiary text-on-tertiary px-8 py-4 rounded-xl font-bold text-lg inline-flex items-center gap-3" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="contact-map-link">
+<span class="material-symbols-outlined">map</span>
+<span id="contact-map-text">افتح الموقع في الخرائط</span>
+                        </a>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<div class="bg-white p-4 rounded-3xl shadow-xl overflow-hidden h-[400px]">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="abstract stylized map view with pin on dental clinic location" data-location="Mascara, Algeria" src="/images/location.webp"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 px-8 text-center bg-primary text-white overflow-hidden relative" id="final-cta">
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-white/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-white/5 rounded-full blur-3xl"></div>
+<div class="max-w-4xl mx-auto relative z-10">
+<h2 class="text-4xl lg:text-5xl font-headline font-black mb-8 leading-tight" id="final-cta-title">لا تؤجل ابتسامتك – احجز الآن واستمتع بصحة أسنان مثالية</h2>
+<p class="text-xl text-white/80 mb-12" id="final-cta-description">فريقنا جاهز لاستقبالك وتوفير أفضل رعاية طبية ممكنة.</p>
+<a class="bg-tertiary text-on-tertiary px-12 py-6 rounded-2xl text-2xl font-black shadow-2xl hover:scale-105 transition-transform inline-flex items-center gap-4" data-booking-link="true" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="final-cta-link">
+<span class="material-symbols-outlined text-4xl">chat</span>
+<span id="final-cta-button">احجز موعدك الآن</span>
+            </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-12 bg-slate-50 dark:bg-slate-950 flex flex-col md:flex-row justify-between items-center px-8 border-t border-slate-100 dark:border-slate-800">
+<div class="text-lg font-bold text-blue-900 dark:text-blue-100 mb-6 md:mb-0" id="footer-brand">
+            د. عبد مريم
+        </div>
+<div class="flex gap-8 text-slate-500 font-plus-jakarta text-body-lg mb-6 md:mb-0" id="footer-links">
+<a class="hover:underline" data-footer-link="true" href="#">سياسة الخصوصية</a>
+<a class="hover:underline" data-footer-link="true" href="#">الشروط والأحكام</a>
+<a class="hover:underline" data-footer-link="true" href="https://wa.me/213540054548">واتساب</a>
+</div>
+
+</footer>
+<!-- Sticky Floating WhatsApp -->
+<a class="fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-2xl z-[100] hover:scale-110 transition-transform flex items-center justify-center" data-booking-link="true" href="https://wa.me/213540054548?text=مرحبا، أريد حجز موعد." id="sticky-whatsapp-link">
+<svg fill="currentColor" height="32" viewbox="0 0 16 16" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.322-5.607L13.601 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path>
+</svg>
+</a>
+<script src="content-loader.js" type="module"></script>
+</body></html>
